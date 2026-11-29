@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261128
+
+> Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> This autumnal view from Letná Park looks out over Prague, which grew up along the banks of the Vltava River in Czechia. In today's image, the river winds its way through the historic Old Town and Malá Strana districts, beneath Mánes Bridge in the foreground. Many beautiful bridges now span the Vltava, but for centuries there was only one, Charles Bridge, pictured second from the bottom. Its first stones were laid in 1357 during the reign of Charles IV and until 1841, it was the only way to cross the river on foot. Today its stone arches, gothic towers, and statues lining the bridge draw large crowds, so tourists are advised to get there by dawn for the best photographs. Or they could walk on to the next crossing, Legion Bridge, which is less crowded and offers beautiful views of the National Theatre, Prague Castle, and its busier neighbor.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![View over Vltava River, Prague, Czechia](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![View over Vltava River, Prague, Czechia](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |
+
 ### 20261127
 
 > Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
@@ -112,27 +131,7 @@
 
 | ![The chapel and hermitage of Santa Justa in Cantabria, Spain](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![The chapel and hermitage of Santa Justa in Cantabria, Spain](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1080x1920.jpg) |
-
-### 20261121
-
-> Nice, Provence-Alpes-Côte d'Azur, France (© Siripong Kaewla-iad/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Bathed in a sun-kissed glow, Nice is a patchwork of terracotta rooftops, historic churches, and pastel façades along the French Riviera, as seen in today's image. Founded by ancient Greeks and long connected to the Italian royal House of Savoy, Nice officially became part of France in 1860. Today, that layered past remains visible throughout the coastal city in the south of France, where old-world architecture meets the blue Mediterranean waters and sunlit hills of the Côte d'Azur.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Nice, Provence-Alpes-Côte d'Azur, France](https://cn.bing.com/th?id=OHR.RedNice_EN-US9978351403_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Nice, Provence-Alpes-Côte d'Azur, France](https://cn.bing.com/th?id=OHR.RedNice_EN-US9978351403_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.RedNice_EN-US9978351403_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.RedNice_EN-US9978351403_1080x1920.jpg) |------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.GilaCliff_EN-US2139490645_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.GilaCliff_EN-US2139490645_1080x1920.jpg) |.bing.com/th?id=OHR.BlueHK_EN-US7870996687_1080x1920.jpg) |_1080x1920.jpg) |s=1&c=4) | ![North Window, Arches National Park, Moab, Utah](https://cn.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1080x1920.jpg) |w_EN-US1170338293_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_1080x1920.jpg) |//cn.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
