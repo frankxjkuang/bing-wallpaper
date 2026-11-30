@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261129
+
+> Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> Lit by streetlights as it crosses this narrow stretch of the Norwegian Sea, Sommarøy Bridge is the only road onto the small fishing island that shares its name. From a distance, with its white sand beaches and turquoise waters, you might think you were somewhere tropical. But Sommarøy sits north of the Arctic Circle, and those are icy waters you're crossing.
+> 
+> It is a land of extremes, where the midnight sun brings 69 days of constant sunlight between May and July, but polar nights plunge it into darkness from November to January. Whenever you visit, nature will put on a show, whether it's chasing the Northern Lights in winter, or exploring the fjords, Arctic scenery, and wildlife in summer. The single-lane bridge links this remote location to its much larger neighbor, the mountainous island of Kvaløya, off the coast of northern Norway.
+> 
+> 
+
+</details>
+
+| ![Sommarøy Bridge at dusk, Norway](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sommarøy Bridge at dusk, Norway](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg) |
+
 ### 20261128
 
 > Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
@@ -112,28 +131,7 @@
 
 | ![Fibonacci Day](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fibonacci Day](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1080x1920.jpg) |
-
-### 20261122
-
-> The chapel and hermitage of Santa Justa in Cantabria, Spain (© Tramont_ana/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Tucked into the cliffs of northern Spain's rugged coastline, the 16th-century Hermitage of Santa Justa seen in today's image overlooks the crashing waves of the Cantabrian Sea. Built partly into the rock and associated with relics of Saints Justa and Rufina, the small chapel eventually became a pilgrimage site, its sheltered stone walls creating a remarkable contrast with the powerful waves and rocky cliffs surrounding it.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![The chapel and hermitage of Santa Justa in Cantabria, Spain](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![The chapel and hermitage of Santa Justa in Cantabria, Spain](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.JustaHermitage_EN-US0130271816_1080x1920.jpg) |w_EN-US1170338293_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.NorthWindow_EN-US1170338293_1080x1920.jpg) |//cn.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1080x1920.jpg) |&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_1080x1920.jpg) |d=OHR.RoseIsland_EN-US0952497192_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
