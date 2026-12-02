@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261130
+
+> The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> Happy St. Andrew's Day! To celebrate the Scottish holiday, we're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down toward the sea. It left steep slopes, hidden plateaus, and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.
+> 
+> Today's image spotlights the Quiraing, where the landslide still moves a few centimeters each year. The name is derived from Old Norse, and it's said that farmers once used the unusual features here to hide their cattle from Viking raiders. The Isle of Skye, off the west coast of mainland Scotland, is home to wild landscapes, ancient castles, and picturesque villages—the perfect place to toast the country's patron saint.
+> 
+> 
+
+</details>
+
+| ![St. Andrew's Day](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![St. Andrew's Day](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1080x1920.jpg) |
+
 ### 20261129
 
 > Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)
@@ -112,30 +131,7 @@
 
 | ![Red squirrel in Cairngorms National Park, Scotland](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Red squirrel in Cairngorms National Park, Scotland](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1080x1920.jpg) |
-
-### 20261123
-
-> Fiddlehead fern (© Reza Saputra/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Today's image shows the gradual coiling of a young fiddlehead's tip, echoing the geometric patterns seen throughout nature. In math, the Fibonacci sequence follows a similar progression, each number formed by adding the two before it: 0, 1, 1, 2, 3, 5, 8, and so on. Today is Fibonacci Day, chosen for the numbers of the date (11/23) to honor the sequence. Eventually the young fern frond shown here will unfurl as it grows, but elsewhere in the plant world, the sequence will continue to appear in the spiraling arrangements of sunflower heads, pinecones, succulents, and pineapples.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Fibonacci Day](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fibonacci Day](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FibonacciFern_EN-US6307771770_1080x1920.jpg) |&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SunsetFlags_EN-US1046151448_1080x1920.jpg) |d=OHR.RoseIsland_EN-US0952497192_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_1080x1920.jpg) |US0872031458_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TrianaSpain_EN-US0872031458_1080x1920.jpg) |ts to sweets shared at schools and workplaces, Diwali continues to light up communities.
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1080x1920.jpg) |ownload landscape 4K](https://cn.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_1080x1920.jpg) |US0872031458_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TrianaSpain_EN-US0872031458_1080x1920.jpg) |ts to sweets shared at schools and workplaces, Diwali continues to light up communities.
 
 </details>
 
