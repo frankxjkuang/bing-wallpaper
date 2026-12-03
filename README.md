@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261201
+
+> Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
+
+<details>
+<summary>Description</summary>
+
+> Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share—they huddle together in groups, shuffling around so each gets a turn in the center, where it's warmest.
+> 
+> December 1 is the anniversary of the 1959 Antarctic Treaty, designed to preserve the southernmost continent for scientific study and peaceful purposes. Thousands of scientists travel here each year to conduct research in various fields, including climate change—the biggest threat to the sea ice on which emperor penguins rely to breed and raise their young.
+> 
+> 
+
+</details>
+
+| ![Antarctica Day](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Antarctica Day](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |
+
 ### 20261130
 
 > The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Bryce Canyon National Park, Utah](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Bryce Canyon National Park, Utah](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1080x1920.jpg) |
-
-### 20261124
-
-> Red squirrel in Cairngorms National Park, Highlands, Scotland (© Scotland: The Big Picture/Minden Pictures)
-
-<details>
-<summary>Description</summary>
-
-> As Britain's only native squirrel species, red squirrels thrive in Scotland's Cairngorms National Park. An important refuge, the park offers ancient Caledonian pine forests and newer conifer woodlands, with plentiful habitat and food for squirrels foraging for Scots pine seeds, nuts, and other tasty morsels year-round. In today's image, a red squirrel is perched amid warm orange and yellow leaves, looking right at home as it ponders its next move in the Scottish Highlands.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Red squirrel in Cairngorms National Park, Scotland](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Red squirrel in Cairngorms National Park, Scotland](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CairngormsSquirrel_EN-US7053432564_1080x1920.jpg) |ownload landscape 4K](https://cn.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.RoseIsland_EN-US0952497192_1080x1920.jpg) |US0872031458_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TrianaSpain_EN-US0872031458_1080x1920.jpg) |ts to sweets shared at schools and workplaces, Diwali continues to light up communities.
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1080x1920.jpg) |.jpg) |ts to sweets shared at schools and workplaces, Diwali continues to light up communities.
 
 </details>
 
