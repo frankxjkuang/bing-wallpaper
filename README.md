@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261202
+
+> The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island country came under siege from the Ottoman Empire, it was built by the ruling knights of the Order of St. John to ward off future invasions.
+> 
+> The city was built from locally excavated limestone, which gives it a honey-colored hue, and is a UNESCO World Heritage Site, home to one of the world's most concentrated collections of historic monuments. The steeple in today's image belongs to St. Paul's Pro-Cathedral, built in the 1840s, while the huge dome belongs to the Basilica of Our Lady of Mount Carmel, founded in 1570. The church was bombed when Malta again came under siege during World War II and was rebuilt in 1958 to include a larger dome in reinforced concrete. Today, it is a symbol of the resilience of this small island, whose strategic importance as a trading hub, naval base, and bridge between continents, has long made it an attractive target.
+> 
+> 
+
+</details>
+
+| ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |
+
 ### 20261201
 
 > Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
@@ -112,32 +131,7 @@
 
 | ![Happy Thanksgiving!](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Happy Thanksgiving!](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_1080x1920.jpg) |
-
-### 20261125
-
-> Sunset Point, Bryce Canyon National Park, Utah (© Colin D. Young/Alamy)
-
-<details>
-<summary>Description</summary>
-
-> Snow transforms Bryce Canyon National Park, blanketing the landscape in white while its fiery orange-red hoodoos rise above the snowy terrain. Seen from Sunset Point, one of the park's most famous overlooks, these fantastical shapes are part of the Claron Formation, whose limestone was deposited about 50 million years ago and later shaped by weathering and erosion. Because much of the park rises above 8,000 feet, snow can arrive as early as October. In today's image, snow clings to the canyon's ridges and spires while mist drifts across the cliffs, creating an iconic winter scene in the American Southwest.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Bryce Canyon National Park, Utah](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Bryce Canyon National Park, Utah](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SunsetPoint_EN-US0827880440_1080x1920.jpg) |.jpg) |ts to sweets shared at schools and workplaces, Diwali continues to light up communities.
-
-</details>
-
-| ![Diwali (Festival of Lights)](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Diwali (Festival of Lights)](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_1080x1920.jpg) |celebrating.
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_1080x1920.jpg) |d landscape 4K](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_1080x1920.jpg) |celebrating.
 
 </details>
 
