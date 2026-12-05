@@ -1,5 +1,43 @@
 ## bing wallpaper
 
+### 20261204
+
+> Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
+
+<details>
+<summary>Description</summary>
+
+> As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, and long legs and tails help with balance, traction, and sharp turns. They can accelerate from 0 to 60 miles per hour in just a few seconds—faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls, and yelps, and can be heard from miles away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.
+> 
+> Today marks both International Cheetah Day and World Wildlife Conservation Day, bringing attention to cheetahs and other threatened species around the world, their status largely due to habitat loss and human-wildlife conflict. From cheetahs and their cubs, like the pair seen in today's image, to the habitats they depend on, conservation efforts help give vulnerable species a future in the wild.
+> 
+> 
+
+</details>
+
+| ![International Cheetah Day](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![International Cheetah Day](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1080x1920.jpg) |
+
+### 20261203
+
+> Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
+
+<details>
+<summary>Description</summary>
+
+> Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.
+> 
+> In today's image, a banyan tree is smothering a stone arch, one of many ruins scattered around the park in Rajasthan, in northwestern India, some dating back to the 10th century. While humans built them, banyan roots—and the tigers that frequent these ruins—are helping nature slowly reclaim them, absorbing them back into the forest.
+> 
+> 
+
+</details>
+
+| ![Indian banyan tree on ruin, Rajasthan, India](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Indian banyan tree on ruin, Rajasthan, India](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |
+
 ### 20261202
 
 > The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
@@ -93,49 +131,7 @@
 
 | ![View over Vltava River, Prague, Czechia](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![View over Vltava River, Prague, Czechia](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |
-
-### 20261127
-
-> Butte at sunset, Face Canyon, Lake Powell, Utah (© Jeff Foott/Minden)
-
-<details>
-<summary>Description</summary>
-
-> Hidden within an ancient sandstone landscape, Face Canyon is one of 96 canyons stretching out from Lake Powell in southern Utah. Many are far from roads and would be hard to reach if they hadn't been flooded by the lake, created in 1963 during the construction of the Glen Canyon Dam. The lake's waters back up about 186 miles, along creeks and canyons which you can explore by boat, kayak, or personal watercraft.
-> 
-> Lake Powell took 17 years to fill to the high-water mark and is America's second-largest human-made lake. It is also a contender for most scenic, boasting blue waters surrounded by sandstone walls. You may need to paddle your way to these serene sunset views, but the journey is part of the adventure. And if you arrive when the sun is at its peak, Face Canyon's high cliff walls will provide you with some welcome relief from the desert sun.
-> 
-> 
-
-</details>
-
-| ![Face Canyon, Lake Powell, Utah](https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Face Canyon, Lake Powell, Utah](https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FaceCanyon_EN-US6254374163_1080x1920.jpg) |
-
-### 20261126
-
-> Two wild tom turkeys (© davidsdodd/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> With their colorful plumage and distinctive gobble, adult male turkeys, known as toms or gobblers, are a familiar sight of the season. Toms, like those pictured here, fan their tail feathers and show off their rich coloring to attract hens. These native birds can be found in the wild across much of North America, often in forest and woodland habitats. Turkeys have also become closely tied to Thanksgiving traditions, serving as a familiar centerpiece of a holiday feast that, for many, is less about what's on the table and more about gathering with family and friends. In today's image, two toms take a Thanksgiving stroll and put their finest feathers forward in the warm glow of autumn.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Happy Thanksgiving!](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Happy Thanksgiving!](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.WildTom_EN-US1069249609_1080x1920.jpg) |d landscape 4K](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.DiwaliLamps_EN-US0788074051_1080x1920.jpg) |celebrating.
-
-</details>
-
-| ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg) |National Park, Maui, Hawaii](https://cn.bing.com/th?id=OHR.PipiwaiTrail_EN-US0631882545_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
