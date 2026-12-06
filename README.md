@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261205
+
+> Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators, and the occasional manatee, while protecting shorelines from erosion, waves, and storm surges. Their overhead branches host birds like osprey, herons, and egrets. In today's image, the rippling canal reflects a wash of pink, purple, and blue across the sky, creating a calm and colorful view of Florida's coast.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Bowman's Beach Mangrove Canal, Sanibel Island, Florida](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Bowman's Beach Mangrove Canal, Sanibel Island, Florida](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1080x1920.jpg) |
+
 ### 20261204
 
 > Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
@@ -112,24 +131,7 @@
 
 | ![Sommarøy Bridge at dusk, Norway](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sommarøy Bridge at dusk, Norway](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg) |
-
-### 20261128
-
-> Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> This autumnal view from Letná Park looks out over Prague, which grew up along the banks of the Vltava River in Czechia. In today's image, the river winds its way through the historic Old Town and Malá Strana districts, beneath Mánes Bridge in the foreground. Many beautiful bridges now span the Vltava, but for centuries there was only one, Charles Bridge, pictured second from the bottom. Its first stones were laid in 1357 during the reign of Charles IV and until 1841, it was the only way to cross the river on foot. Today its stone arches, gothic towers, and statues lining the bridge draw large crowds, so tourists are advised to get there by dawn for the best photographs. Or they could walk on to the next crossing, Legion Bridge, which is less crowded and offers beautiful views of the National Theatre, Prague Castle, and its busier neighbor.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![View over Vltava River, Prague, Czechia](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![View over Vltava River, Prague, Czechia](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
