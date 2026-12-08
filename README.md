@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261207
+
+> American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
+
+<details>
+<summary>Description</summary>
+
+> Each December 7, National Pearl Harbor Remembrance Day honors the 2,403 service members and civilians killed during the 1941 surprise attack on Pearl Harbor. A pivotal event that led the United States into World War II, President Franklin D. Roosevelt described it as “a date which will live in infamy," emphasizing the shock, betrayal, and historical significance of the event. Established by Congress in 1994, Pearl Harbor Day preserves the memory of a moment that changed US history forever.
+> 
+> Today, the 184-foot-long USS Arizona Memorial, a structure established in 1962, spans the sunken battleship, which remains the final resting place for over 900 crew members. More than eight decades after the attack, oil continues to seep from the ship and rise through the waters of Pearl Harbor, sometimes described as the "black tears" of the USS Arizona. In today's image, the American flag flies above the memorial, offering a poignant reminder of the lives lost and the lasting significance of December 7.
+> 
+> 
+
+</details>
+
+| ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |
+
 ### 20261206
 
 > Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Antarctica Day](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Antarctica Day](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |
-
-### 20261130
-
-> The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Happy St. Andrew's Day! To celebrate the Scottish holiday, we're looking out over one of Scotland's most otherworldly landscapes, formed by ancient landslides on the Isle of Skye. Millions of years ago, layers of heavy lava settled here on top of soft clay and rock, before gradually sliding down toward the sea. It left steep slopes, hidden plateaus, and jagged rock formations along the Trotternish Peninsula, which forms Skye's northernmost tip.
-> 
-> Today's image spotlights the Quiraing, where the landslide still moves a few centimeters each year. The name is derived from Old Norse, and it's said that farmers once used the unusual features here to hide their cattle from Viking raiders. The Isle of Skye, off the west coast of mainland Scotland, is home to wild landscapes, ancient castles, and picturesque villages—the perfect place to toast the country's patron saint.
-> 
-> 
-
-</details>
-
-| ![St. Andrew's Day](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![St. Andrew's Day](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_1080x1920.jpg) |ndscape 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SommaroyBridge_EN-US6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
