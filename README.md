@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261208
+
+> Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe—a fitting sight for National Christmas Tree Day.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg) |
+
 ### 20261207
 
 > American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
@@ -112,26 +131,7 @@
 
 | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |
-
-### 20261201
-
-> Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)
-
-<details>
-<summary>Description</summary>
-
-> Who better to wish us a happy Antarctica Day than this waddle of emperor penguins, one of the frozen continent's most iconic species. While humans here are restricted to scientific research stations and expeditions, emperor penguins have learned to adapt to Antarctica's inhospitable climate. The emperors' dense feathers and fat reserves help to keep them warm. And this sociable bunch know how to share—they huddle together in groups, shuffling around so each gets a turn in the center, where it's warmest.
-> 
-> December 1 is the anniversary of the 1959 Antarctic Treaty, designed to preserve the southernmost continent for scientific study and peaceful purposes. Thousands of scientists travel here each year to conduct research in various fields, including climate change—the biggest threat to the sea ice on which emperor penguins rely to breed and raise their young.
-> 
-> 
-
-</details>
-
-| ![Antarctica Day](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Antarctica Day](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
