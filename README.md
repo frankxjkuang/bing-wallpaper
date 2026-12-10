@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261209
+
+> Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> On the Mediterranean coast in Antalya, Türkiye, the ancient Temple of Apollo has welcomed visitors for nearly 2,000 years. Once part of the Greco-Roman settlement of Side, the temple's surviving columns and ruins stand today as a striking reminder of the civilizations that shaped this port city. Built around 150 CE and dedicated to the god of music, harmony, and light, the Roman temple remains one of the area's notable historical attractions. In today's image, centuries-old stone glows beneath golden lights and a dusky blue sky, creating a moody meeting of past and present.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg) |
+
 ### 20261208
 
 > Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
@@ -112,24 +131,7 @@
 
 | ![Indian banyan tree on ruin, Rajasthan, India](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Indian banyan tree on ruin, Rajasthan, India](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |
-
-### 20261202
-
-> The historic city of Valletta, Malta (© RudyBalasko/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> The fortress city of Valletta towers above the coast of Malta, surrounded by imposing walls rising out of the Mediterranean Sea. Founded in 1566, a year after the island country came under siege from the Ottoman Empire, it was built by the ruling knights of the Order of St. John to ward off future invasions.
-> 
-> The city was built from locally excavated limestone, which gives it a honey-colored hue, and is a UNESCO World Heritage Site, home to one of the world's most concentrated collections of historic monuments. The steeple in today's image belongs to St. Paul's Pro-Cathedral, built in the 1840s, while the huge dome belongs to the Basilica of Our Lady of Mount Carmel, founded in 1570. The church was bombed when Malta again came under siege during World War II and was rebuilt in 1958 to include a larger dome in reinforced concrete. Today, it is a symbol of the resilience of this small island, whose strategic importance as a trading hub, naval base, and bridge between continents, has long made it an attractive target.
-> 
-> 
-
-</details>
-
-| ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
