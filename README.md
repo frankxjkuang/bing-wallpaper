@@ -1,13 +1,32 @@
 ## bing wallpaper
 
-### 20261209
+### 20261211
 
-> Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
+> 喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> On the Mediterranean coast in Antalya, Türkiye, the ancient Temple of Apollo has welcomed visitors for nearly 2,000 years. Once part of the Greco-Roman settlement of Side, the temple's surviving columns and ruins stand today as a striking reminder of the civilizations that shaped this port city. Built around 150 CE and dedicated to the god of music, harmony, and light, the Roman temple remains one of the area's notable historical attractions. In today's image, centuries-old stone glows beneath golden lights and a dusky blue sky, creating a moody meeting of past and present.
+> 欢迎来到喜马拉雅山脉。这里不仅坐落着世界上一些最高的山峰，还生活着逾5000万人。这条山脉绵延约1500英里，横跨五个国家；从山麓的热带气候区，到珠穆朗玛峰和乔戈里峰（K2）严酷而冰封的峰顶，气温变化极大。这片壮观的山脉也是多条大河与数千条冰川的源头。然而，随着气候变化，冰川不断消融，冰川湖也越来越不稳定，给山区居民带来了新的危险。
+> 
+> 在国际山岳日，我们赞美这些美丽的庞然大物，同时也正视它们面临的挑战，认识到它们对世界各地社区的重要性。今天的图片拍摄于印度北部的北阿坎德邦，从乔普塔可以看到夕阳最后一抹光芒洒在加瓦尔喜马拉雅山脉的群峰上。
+> 
+> 
+
+</details>
+
+| ![国际山岳日](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![国际山岳日](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_1080x1920.jpg) |
+
+### 20261210
+
+> 黎明时分的黇鹿，柴郡，英格兰 (© Ben Hall/Nature Picture Library)
+
+<details>
+<summary>Description</summary>
+
+> 在英格兰西北部的树林间，今天图片中的一只黇鹿缓缓现身。金色阳光穿过树木，映出它呼出的白气，让清晨的漫步化作迷人的景象。黇鹿身形优雅，鹿角独具特色，很容易辨认；成年雄鹿的鹿角会长得宽大而扁平。它们的毛色各异，既有常见的带斑点栗色，也有深色甚至近乎白色。几个世纪以来，黇鹿一直在林野间自由活动，在英国的林地、草原和公园中都很常见。
 > 
 > 
 > 
@@ -15,18 +34,37 @@
 
 </details>
 
-| ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![黎明时分的黇鹿，柴郡，英格兰](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![黎明时分的黇鹿，柴郡，英格兰](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_1080x1920.jpg) |
+
+### 20261209
+
+> 阿波罗神庙，锡德古城，安塔利亚，土耳其 (© ozgurdonmaz/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> 在土耳其安塔利亚的地中海沿岸，古老的阿波罗神庙已矗立近2000年。神庙曾是希腊—罗马时期锡德古城的一部分，如今留存的石柱与遗迹，依然令人想起塑造了这座港口城市的古代文明。这座罗马神庙建于公元150年左右，供奉音乐、和谐与光明之神阿波罗，至今仍是当地著名的历史景点之一。在今天的图片中，历经数个世纪的石头在金色灯光和暮色中的蓝色天空下熠熠生辉，让过去与现在在充满氛围感的画面中相遇。
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![土耳其安塔利亚锡德古城的阿波罗神庙](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![土耳其安塔利亚锡德古城的阿波罗神庙](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TempleApollo_ZH-CN4760088491_1080x1920.jpg) |
 
 ### 20261208
 
-> Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
+> 北极光下白雪覆盖的森林，莱维，拉普兰，芬兰 (© Roberto Moiola/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe—a fitting sight for National Christmas Tree Day.
+> 在北极圈以北，芬兰拉普兰漫长的冬夜为绚丽的北极光提供了一片漆黑的天幕。带电的太阳粒子撞击地球高层大气中的气体，便形成了这场夜空奇观。在这一地区，一年中大约有200个夜晚可以观赏到北极光。这里白雪覆盖的常青树林中，还生长着这个季节最为人熟悉的象征之一：圣诞树。在今天的图片中，莱维一棵覆满白雪的常青树上方，明亮的绿色光带掠过夜空，宛如雪景球中的冬日世界。
 > 
 > 
 > 
@@ -34,37 +72,37 @@
 
 </details>
 
-| ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![北极光下白雪覆盖的森林](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![北极光下白雪覆盖的森林](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LaplandTree_ZH-CN4766952241_1080x1920.jpg) |
 
 ### 20261207
 
-> American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
+> 喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)
 
 <details>
 <summary>Description</summary>
 
-> Each December 7, National Pearl Harbor Remembrance Day honors the 2,403 service members and civilians killed during the 1941 surprise attack on Pearl Harbor. A pivotal event that led the United States into World War II, President Franklin D. Roosevelt described it as “a date which will live in infamy," emphasizing the shock, betrayal, and historical significance of the event. Established by Congress in 1994, Pearl Harbor Day preserves the memory of a moment that changed US history forever.
+> 在中国传统文化中，大雪意味着仲冬时节正式拉开序幕。随着气温逐渐下降，雪花纷纷飘落，大地也进入静谧的休养时节。中国各地延续着丰富的冬日习俗：北方人家忙着腌制肉食、储藏冬菜，为寒冬做好准备；人们也会围坐一桌，品尝温热滋补的时令美食，在团聚中感受冬日的温情。从迎接初雪到围炉共享家常滋味，这些传统习俗承载着中国人顺应时节、珍惜生活的朴素智慧。
 > 
-> Today, the 184-foot-long USS Arizona Memorial, a structure established in 1962, spans the sunken battleship, which remains the final resting place for over 900 crew members. More than eight decades after the attack, oil continues to seep from the ship and rise through the waters of Pearl Harbor, sometimes described as the "black tears" of the USS Arizona. In today's image, the American flag flies above the memorial, offering a poignant reminder of the lives lost and the lasting significance of December 7.
+> 坐落于新疆阿尔泰山脉深处的喀纳斯，在冬日展现出别样的壮美。连绵的雪峰高耸入云，覆满白雪的云杉林沿着山峦铺展，蜿蜒的河流穿行于静谧的雪谷之间。薄雾轻轻掠过冰雪覆盖的原野，为山林与河谷蒙上一层朦胧诗意。粉紫色的天空映衬着皑皑雪山，天地仿佛化作一幅清冷而梦幻的冬日画卷。
 > 
 > 
 
 </details>
 
-| ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![喀纳斯的雪景，新疆，中国](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![喀纳斯的雪景，新疆，中国](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_1080x1920.jpg) |
 
 ### 20261206
 
-> Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
+> 俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colorful evening sky, creating a dreamy, cinematic panorama.
+> 渔人堡高踞多瑙河畔，坐落于历史悠久的布达城堡区。从这里可以饱览布达佩斯的风光；该区是联合国教科文组织世界遗产的一部分。这座中世纪风格的建筑建于1895年至1902年，为纪念匈牙利建国一千周年而修建。它的七座塔楼象征着与公元895年匈牙利建国有关的马扎尔部落首领。在今天的图片中，渔人堡宛如童话世界里的石塔隔着蜿蜒的多瑙河，遥望醒目的匈牙利国会大厦。暮色中的布达佩斯沐浴在绚丽的晚霞下，呈现出梦幻般的电影画面。
 > 
 > 
 > 
@@ -72,18 +110,18 @@
 
 </details>
 
-| ![Fisherman's Bastion overlooking the Danube, Hungary](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fisherman's Bastion overlooking the Danube, Hungary](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![俯瞰多瑙河的渔人堡，匈牙利](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![俯瞰多瑙河的渔人堡，匈牙利](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_1080x1920.jpg) |
 
 ### 20261205
 
-> Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
+> 鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators, and the occasional manatee, while protecting shorelines from erosion, waves, and storm surges. Their overhead branches host birds like osprey, herons, and egrets. In today's image, the rippling canal reflects a wash of pink, purple, and blue across the sky, creating a calm and colorful view of Florida's coast.
+> 在鲍曼海滩，一条宁静的运河蜿蜒穿过葱郁的海岸景观。红树林植物沿水边繁茂生长，稳固海岸线并过滤水质。它们盘根错节的根系为鱼类、短吻鳄和偶尔到访的海牛营造了宝贵的栖息地，同时保护海岸免受侵蚀、海浪和风暴潮的冲击。头顶的枝杈则成为鱼鹰、鹭类和白鹭类等鸟儿的栖息之所。今天的照片中，平静的运河映出天空中交织的粉色、紫色和蓝色，呈现出佛罗里达州海岸宁静而绚丽的景致。
 > 
 > 
 > 
@@ -91,39 +129,9 @@
 
 </details>
 
-| ![Bowman's Beach Mangrove Canal, Sanibel Island, Florida](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Bowman's Beach Mangrove Canal, Sanibel Island, Florida](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![鲍曼海滩红树林运河，佛罗里达州](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![鲍曼海滩红树林运河，佛罗里达州](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1080x1920.jpg) |
-
-### 20261204
-
-> Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)
-
-<details>
-<summary>Description</summary>
-
-> As the world's fastest land animals, cheetahs are built for speed. Their slender bodies, semi-retractable claws, and long legs and tails help with balance, traction, and sharp turns. They can accelerate from 0 to 60 miles per hour in just a few seconds—faster than many sports cars. Cheetahs don't roar, instead communicating through chirps, purrs, growls, and yelps, and can be heard from miles away. As remarkable as cheetahs are, they're also one of the most endangered big cats in the world.
-> 
-> Today marks both International Cheetah Day and World Wildlife Conservation Day, bringing attention to cheetahs and other threatened species around the world, their status largely due to habitat loss and human-wildlife conflict. From cheetahs and their cubs, like the pair seen in today's image, to the habitats they depend on, conservation efforts help give vulnerable species a future in the wild.
-> 
-> 
-
-</details>
-
-| ![International Cheetah Day](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![International Cheetah Day](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CheetahLove_EN-US7276134357_1080x1920.jpg) |
-
-### 20261203
-
-> Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)
-
-<details>
-<summary>Description</summary>
-
-> Deep within Ranthambore National Park, Indian banyan trees take root. Let the other trees grow from the ground up; banyan seeds sprout on branches, buildings, or ruins, dropped by passing birds. Once there, their aerial roots descend to the ground, slowly thickening into branch-supporting trunks. This allows the fig trees to spread over huge areas, providing fruit and shelter for wildlife, and welcome shade for people.
-> 
-> In today's image, a banyan tree is smothering a stone arch, one of many ruins scattered around the park in Rajasthan, in northwestern India, some dating back to the 10th century. While humans built them, banyan roots—and the tigers that frequent these ruins—are helping nature slowly reclaim them, absorbing them back into the forest.
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_1080x1920.jpg) |Rajasthan, in northwestern India, some dating back to the 10th century. While humans built them, banyan roots—and the tigers that frequent these ruins—are helping nature slowly reclaim them, absorbing them back into the forest.
 > 
 > 
 
