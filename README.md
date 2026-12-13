@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261212
+
+> Poinsettia plant (© egiadone/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> It might look like we're peering into the heart of an enormous red flower, but this cheery pot plant isn't quite what it seems. The poinsettia's red petals are actually special leaves called bracts, surrounding the tiny flowers in the center.
+> 
+> Native to Mexico and Central America, the poinsettia arrived here in 1828, courtesy of US diplomat and botanist Joel Roberts Poinsett, who brought cuttings to South Carolina. In Mexico, it is still known as flor de Nochebuena, or Christmas Eve flower. As it blooms naturally in winter in festive shades of red and green, it has firmly established itself among holiday traditions in the US.
+> 
+> 
+
+</details>
+
+| ![National Poinsettia Day](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Poinsettia Day](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg) |
+
 ### 20261211
 
 > Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Fisherman's Bastion overlooking the Danube, Hungary](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fisherman's Bastion overlooking the Danube, Hungary](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg) |
-
-### 20261205
-
-> Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> At Bowman's Beach, a tranquil canal winds through a lush coastal landscape. Mangroves thrive along the water's edge, stabilizing the shoreline and filtering the water. Their intricate root systems create a valuable habitat for fish, alligators, and the occasional manatee, while protecting shorelines from erosion, waves, and storm surges. Their overhead branches host birds like osprey, herons, and egrets. In today's image, the rippling canal reflects a wash of pink, purple, and blue across the sky, creating a calm and colorful view of Florida's coast.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Bowman's Beach Mangrove Canal, Sanibel Island, Florida](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Bowman's Beach Mangrove Canal, Sanibel Island, Florida](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SanibelMangroves_EN-US7417090778_1080x1920.jpg) |80x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg) |groves_EN-US7417090778_1080x1920.jpg) |80x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
