@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261213
+
+> Icelandic horses at sunset (© Jude Limage/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.
+> 
+> Among the purest horse breeds in the world, they have been isolated from other breeds for more than 1,000 years. They arrived on Viking ships to help settlers survive a wild country and were venerated in Norse mythology. To protect the breed, those that leave Iceland are never allowed to return. But many do leave. Their gentle nature and intelligence make them popular as riding horses and they are found all over the world, from Greenland and Alaska to the warmer climates of Australia and Hawaii.
+> 
+> 
+
+</details>
+
+| ![Icelandic horses at sunset](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Icelandic horses at sunset](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |
+
 ### 20261212
 
 > Poinsettia plant (© egiadone/Getty Images)
@@ -112,28 +131,7 @@
 
 | ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |
-
-### 20261206
-
-> Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Perched high above the Danube River, Fisherman's Bastion offers sweeping views across Budapest from the historic Buda Castle District, part of a UNESCO World Heritage Site. Built between 1895 and 1902 to mark the Hungarian state's millennial anniversary, the medieval-inspired structure features seven towers symbolizing the Magyar chieftains associated with the founding of Hungary in 895. In today's image, the Bastion's storybook-like stone towers look across the winding Danube toward the prominent Hungarian Parliament Building, while the rest of Budapest glows beneath a colorful evening sky, creating a dreamy, cinematic panorama.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Fisherman's Bastion overlooking the Danube, Hungary](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fisherman's Bastion overlooking the Danube, Hungary](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BlueDanube_EN-US7561156212_1080x1920.jpg) |groves_EN-US7417090778_1080x1920.jpg) |80x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |/cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
