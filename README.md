@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261214
+
+> Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
+
+<details>
+<summary>Description</summary>
+
+> Brightening this winter scene, a common redpoll settles on an alder stem in search of a snack. These small winter finches arrive across Canada and the northern US in large flocks some years, when food is scarce further north. They can be spotted at backyard birdfeeders and are one of hundreds of species tracked by eagle-eyed birdwatchers during the Audubon Christmas Bird Count, which starts today.
+> 
+> The event brings together thousands of volunteers who record each bird species they spot, on a designated day between December 14 and January 5. From American kestrels to zone-tailed hawks, hundreds of species are counted, helping to track populations and migration patterns. The project began with just 27 birdwatchers in 1900 and has since spread across the Americas, becoming one of the world's longest-running community science projects.
+> 
+> 
+
+</details>
+
+| ![Common redpoll perched in alder, New York](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Common redpoll perched in alder, New York](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |
+
 ### 20261213
 
 > Icelandic horses at sunset (© Jude Limage/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg) |
-
-### 20261207
-
-> American flag flying over the USS Arizona memorial, Pearl Harbor, Hawaii (© Michael Warwick/Shutterstock)
-
-<details>
-<summary>Description</summary>
-
-> Each December 7, National Pearl Harbor Remembrance Day honors the 2,403 service members and civilians killed during the 1941 surprise attack on Pearl Harbor. A pivotal event that led the United States into World War II, President Franklin D. Roosevelt described it as “a date which will live in infamy," emphasizing the shock, betrayal, and historical significance of the event. Established by Congress in 1994, Pearl Harbor Day preserves the memory of a moment that changed US history forever.
-> 
-> Today, the 184-foot-long USS Arizona Memorial, a structure established in 1962, spans the sunken battleship, which remains the final resting place for over 900 crew members. More than eight decades after the attack, oil continues to seep from the ship and rise through the waters of Pearl Harbor, sometimes described as the "black tears" of the USS Arizona. In today's image, the American flag flies above the memorial, offering a poignant reminder of the lives lost and the lasting significance of December 7.
-> 
-> 
-
-</details>
-
-| ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Pearl Harbor Day](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |/cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg) |7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |/cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
