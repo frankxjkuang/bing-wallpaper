@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261215
+
+> Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> While other Christmas markets favor town squares lined with shops and churches, the one featured in today's image embraces the steep, wooded hills of the Ravenna Gorge in Baden-Württemberg, southwest Germany. Huddled beneath the arches of a towering viaduct in the heart of the Black Forest, this small market features merchants selling wooden toys, cuckoo clocks, and other local crafts. Foodies can follow their noses to stalls packed with Black Forest delicacies to savor, washed down with mulled wine, hot chocolate, or apple cider. To frame this festive scene, the Ravenna Bridge's arches light up in different colors after dark, while train whistles echo down the gorge, announcing their arrival before they rumble overhead.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Christmas market in Germany’s Ravenna Gorge](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Christmas market in Germany’s Ravenna Gorge](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BlackForest_EN-US3776423690_1080x1920.jpg) |
+
 ### 20261214
 
 > Common redpoll perched in alder during a snowstorm in New York (© Marie Read/Minden Pictures)
@@ -112,26 +131,7 @@
 
 | ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg) |
-
-### 20261208
-
-> Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> North of the Arctic Circle, Finnish Lapland experiences long winter nights that provide a dark canvas for the wondrous aurora borealis. This night sky spectacle happens when charged solar particles crash into gases in Earth's upper atmosphere and can be seen roughly 200 nights a year in this region. Its snow-covered evergreen forests are also home to one of the season's most familiar symbols: the Christmas tree. In today's image, brilliant green ribbons sweep across the night sky above a lone snow-laden evergreen in Levi, creating a wintry scene that feels straight out of a snow globe—a fitting sight for National Christmas Tree Day.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Northern Lights, Levi, Lapland, Finland](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LaplandTree_EN-US7910101091_1080x1920.jpg) |7679981157_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PearlHarborFlag_EN-US7679981157_1080x1920.jpg) |/cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg) |-US7679981157_1080x1920.jpg) |/cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
