@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261216
+
+> Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
+
+<details>
+<summary>Description</summary>
+
+> At the southeastern tip of the Alps, Mount Triglav rises to 9,396 feet, the highest point in Slovenia. Scaling this national icon is a rite of passage in a country where hiking and mountaineering are considered part of its heritage. The Triglav massif is pictured here, towering above the sprawling spruce forests of Pokljuka, a high plateau stretching across this section of the Julian Alps. More than half of Slovenia is covered by forest.
+> 
+> This area of Triglav National Park is popular with cross-country skiers and biathletes, as well as being a starting base for high-alpine hikes toward Triglav. In today's image, a cold morning sunrise hits the peaks of the Triglav massif, coating them in alpenglow, the pinkish hue that illuminates mountain tops at sunrise and sunset, particularly in cooler months.
+> 
+> 
+
+</details>
+
+| ![Spruce forest, Pokljuka, Slovenia](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Spruce forest, Pokljuka, Slovenia](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Pokljuka_EN-US7749486814_1080x1920.jpg) |
+
 ### 20261215
 
 > Christmas market in the Ravenna Gorge, Black Forest, Germany (© Arnulf Hettrich/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Fallow deer at dawn, Cheshire, England](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fallow deer at dawn, Cheshire, England](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1080x1920.jpg) |
-
-### 20261209
-
-> Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> On the Mediterranean coast in Antalya, Türkiye, the ancient Temple of Apollo has welcomed visitors for nearly 2,000 years. Once part of the Greco-Roman settlement of Side, the temple's surviving columns and ruins stand today as a striking reminder of the civilizations that shaped this port city. Built around 150 CE and dedicated to the god of music, harmony, and light, the Roman temple remains one of the area's notable historical attractions. In today's image, centuries-old stone glows beneath golden lights and a dusky blue sky, creating a moody meeting of past and present.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Temple of Apollo in Side, Antalya, Türkiye](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TempleApollo_EN-US8056177686_1080x1920.jpg) |-US7679981157_1080x1920.jpg) |/cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FicasBenghalensis_EN-US7128870149_1080x1920.jpg) |N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1080x1920.jpg) ||N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
