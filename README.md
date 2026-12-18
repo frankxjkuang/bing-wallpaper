@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261217
+
+> First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
+
+<details>
+<summary>Description</summary>
+
+> Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.
+> 
+> The railroad winds its way along the Tadami River, past mountains, through tunnels, and across numerous bridges. Each season brings picturesque scenes, from the silver snow-laden landscape of winter to summer's lush greenery and the reds and golds of fall. Among the most popular photography spots is the First Tadami River Bridge, pictured in today's image crossing a forested valley, its iron frame reflected in the river beneath. For that picture-perfect shot, timing is everything: capture the tiny green train chugging across as it makes its way between stations near the small town of Mishima.
+> 
+> 
+
+</details>
+
+| ![First Tadami River Bridge, Japan](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![First Tadami River Bridge, Japan](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg) |
+
 ### 20261216
 
 > Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)
@@ -112,28 +131,7 @@
 
 | ![International Mountain Day](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![International Mountain Day](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg) |
-
-### 20261210
-
-> Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)
-
-<details>
-<summary>Description</summary>
-
-> Tucked among the woodlands of northwest England, a fallow deer emerges in today's image, its breath visible as golden sunlight streams between the trees, transforming its morning stroll into an enchanting scene. Fallow deer are easily recognized by their graceful build and distinctive antlers, which grow into a broad and flattened shape in mature bucks. Their coats can vary in color, from the familiar speckled chestnut to much darker or nearly white shades. Seen roaming freely across forests and countrysides for centuries, fallow deer are a familiar sight in British woodlands, grasslands, and parks.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Fallow deer at dawn, Cheshire, England](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Fallow deer at dawn, Cheshire, England](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CheshireDeer_EN-US3821670690_1080x1920.jpg) ||N-US6993641480_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sunrise in Valletta, Malta](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg) |D.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
