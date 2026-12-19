@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261218
+
+> Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg) |
+
 ### 20261217
 
 > First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
@@ -112,26 +131,7 @@
 
 | ![National Poinsettia Day](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Poinsettia Day](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg) |
-
-### 20261211
-
-> Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Welcome to the Himalayas, home to some of the world's highest peaks, and more than 50 million people. Stretching roughly 1,500 miles across five countries, temperatures range from tropical climates in their foothills to the hostile frozen peaks of Everest and K2. This spectacular range is also the source of major rivers and thousands of glaciers. But with climate change, the glaciers are melting and glacial lakes are growing more unstable, bringing new dangers to mountain communities.
-> 
-> On International Mountain Day, we celebrate these beautiful behemoths but also acknowledge the challenges facing them and recognize their importance to communities around the world. Today's image shows the sun's last light catching the peaks of the Garhwal Himalayas, seen from Chopta, in the northern Indian state of Uttarakhand.
-> 
-> 
-
-</details>
-
-| ![International Mountain Day](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![International Mountain Day](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg) |D.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg) |s://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg) |D.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
