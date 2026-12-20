@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261219
+
+> Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
+
+<details>
+<summary>Description</summary>
+
+> It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behavior, and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears, and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Two giant pandas climbing a tree, Sichuan, China](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Two giant pandas climbing a tree, Sichuan, China](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg) |
+
 ### 20261218
 
 > Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Icelandic horses at sunset](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Icelandic horses at sunset](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |
-
-### 20261212
-
-> Poinsettia plant (© egiadone/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> It might look like we're peering into the heart of an enormous red flower, but this cheery pot plant isn't quite what it seems. The poinsettia's red petals are actually special leaves called bracts, surrounding the tiny flowers in the center.
-> 
-> Native to Mexico and Central America, the poinsettia arrived here in 1828, courtesy of US diplomat and botanist Joel Roberts Poinsett, who brought cuttings to South Carolina. In Mexico, it is still known as flor de Nochebuena, or Christmas Eve flower. As it blooms naturally in winter in festive shades of red and green, it has firmly established itself among holiday traditions in the US.
-> 
-> 
-
-</details>
-
-| ![National Poinsettia Day](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Poinsettia Day](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PoinsettiaSparkle_EN-US2807284454_1080x1920.jpg) |s://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ChoptaTrek_EN-US2628208207_1080x1920.jpg) |D.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
