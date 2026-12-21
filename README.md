@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261220
+
+> Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
+
+<details>
+<summary>Description</summary>
+
+> Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange, and purple. Beneath the steep mountains and colorful aurora, the fishing village reflects the enduring connection between Lofoten Islands' communities and the sea.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Aurora borealis over Hamnøy in Norway](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Aurora borealis over Hamnøy in Norway](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1080x1920.jpg) |
+
 ### 20261219
 
 > Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
@@ -112,26 +131,7 @@
 
 | ![Common redpoll perched in alder, New York](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Common redpoll perched in alder, New York](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |
-
-### 20261213
-
-> Icelandic horses at sunset (© Jude Limage/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> As winter rolls in, these Icelandic horses take the chill in their short stride. Their thick coats and compact build have helped them to shrug off centuries of high winds and snowstorms in their homeland. Their sure-footedness allows them to navigate tricky terrain, from wading through glacial rivers to carrying riders across Iceland's lava fields and highland valleys.
-> 
-> Among the purest horse breeds in the world, they have been isolated from other breeds for more than 1,000 years. They arrived on Viking ships to help settlers survive a wild country and were venerated in Norse mythology. To protect the breed, those that leave Iceland are never allowed to return. But many do leave. Their gentle nature and intelligence make them popular as riding horses and they are found all over the world, from Greenland and Alaska to the warmer climates of Australia and Hawaii.
-> 
-> 
-
-</details>
-
-| ![Icelandic horses at sunset](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Icelandic horses at sunset](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
