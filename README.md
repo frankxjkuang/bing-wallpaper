@@ -1,13 +1,13 @@
 ## bing wallpaper
 
-### 20261222
+### 20261223
 
-> 七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)
+> The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> 北京颐和园的十七孔桥建于清朝的1750年，连接热门旅游景点南湖岛与昆明湖东岸，桥上有17个由灰绿色花岗岩雕砌而成的桥孔。这座长150米的桥上，数百根汉白玉栏柱饰有石狮。有些石狮仿佛正在巡逻，另一些似乎在玩捉迷藏，但它们都是为驱邪而建造的守护象征。十七孔桥以冬季日落时的“金光穿洞”景象闻名，这一景象在11月至次年1月可见，冬至前后是最佳观赏期。夕阳与桥身连成一线，金色阳光穿过桥孔，形成了今天图片中所见的璀璨景象。
+> Thousands of twinkling lights spiral around the towering columns of Edinburgh’s The Dome, transforming its stately façade into the holiday spectacle seen in today's image. Formerly a bank headquarters, the landmark also features gilded balusters, arched ceilings, and a central dome, its design evoking a classical Greek temple in the middle of the bustling city. Today, the historic building has entered the hospitality world, now home to The Dome, a popular restaurant and bar well known for its elaborate holiday display. Each year, thousands of lights, garlands, and ornaments transform the grand building into one of the Scottish capital's most distinctive festive sights. The decorations are on display this season until January 10.
 > 
 > 
 > 
@@ -15,18 +15,37 @@
 
 </details>
 
-| ![冬至，中国十七孔桥](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![冬至，中国十七孔桥](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![The Dome restaurant in Edinburgh, Scotland](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![The Dome restaurant in Edinburgh, Scotland](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EdinburghHoliday_EN-US6050853867_1080x1920.jpg) |
+
+### 20261222
+
+> Holiday lights on Cape Neddick Light in York, Maine (© DenisTangneyJr/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> Cape Neddick Light shines a little brighter for the holidays in today's image, with festive lights tracing the lighthouse and keeper's house above Maine's snowy coastline. Better known as Nubble Light or the Nubble, the lighthouse—one of 65 across the state—was built on this rocky granite "nub" of an island just offshore from York and has guided sailors along the coast since 1879. While the lighthouse and grounds aren't currently open to the public, the Nubble continues to shine over the Atlantic today, and each holiday season, thousands of twinkling lights transform the beloved landmark into a scene fit for a holiday card.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Holiday lights on Nubble Light, York, Maine](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Holiday lights on Nubble Light, York, Maine](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1080x1920.jpg) |
 
 ### 20261221
 
-> 梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)
+> The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> 梦莲湖坐落于班夫国家公园群峰之间，是加拿大最迷人的山间景观之一。冰川融水汇入湖中，使湖水呈现鲜亮的蓝绿色；高耸的十峰谷群峰环绕四周。冰川融水携带的细小岩石颗粒散射阳光，造就了湖水独特的色彩。站在湖岸，云杉和冷杉林为眼前的景色勾勒出边框；沿着徒步小径，还可以从不同角度欣赏周围的加拿大落基山脉。这是一幅由冰、岩石与岁月共同雕琢的画卷。
+> Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from gray-green granite. Hundreds of white marble posts across the 150-meter-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek—but all were built as protective symbols to ward off evil spirits. The bridge is famous for the "Golden Light Through the Arches" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.
 > 
 > 
 > 
@@ -34,18 +53,18 @@
 
 </details>
 
-| ![梦莲湖 班夫国家公园](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![梦莲湖 班夫国家公园](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![Winter solstice, Seventeen-Arch Bridge, China](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Winter solstice, Seventeen-Arch Bridge, China](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1080x1920.jpg) |
 
 ### 20261220
 
-> 哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)
+> Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)
 
 <details>
 <summary>Description</summary>
 
-> 绿色光带在挪威罗弗敦群岛上空舞动，照亮了白雪覆盖的群峰与深色海水之间的渔村哈姆诺伊（Hamnøy）。在今天的图片中，传统渔民小屋点亮了海岸线，映照出当地数百年来由渔业传统塑造的生活方式。冬至前后，群岛会迎来极夜，太阳连续数周停留在地平线以下。虽然夜空中可能出现北极光，但柔和的暮光也会持续数小时，为大地染上蓝色、粉色、橙色和紫色。在陡峭的山峦与绚丽的极光之下，这座渔村体现了罗弗敦群岛居民与大海之间绵延至今的深厚联系。
+> Green ribbons of light dance above Norway's Lofoten Islands, illuminating the fishing village of Hamnøy among snow-covered peaks and dark coastal waters. Traditional fishermen's cabins, or rorbuer, brighten the shoreline in today's image, reflecting a way of life shaped over centuries by the region's fishing heritage. Around the winter solstice, the islands experience polar night, when the sun remains below the horizon for several weeks. While the Northern Lights may appear in the night sky, hours of soft twilight also glow across the landscape in shades of blue, pink, orange, and purple. Beneath the steep mountains and colorful aurora, the fishing village reflects the enduring connection between Lofoten Islands' communities and the sea.
 > 
 > 
 > 
@@ -53,18 +72,18 @@
 
 </details>
 
-| ![挪威哈姆诺伊上空的北极光](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![挪威哈姆诺伊上空的北极光](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![Aurora borealis over Hamnøy in Norway](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Aurora borealis over Hamnøy in Norway](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Hamnoy_EN-US3177203529_1080x1920.jpg) |
 
 ### 20261219
 
-> 两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)
+> Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)
 
 <details>
 <summary>Description</summary>
 
-> 今天图片中的两只大熊猫置身冬日雪景，四周雪花纷飞，黑白分明的皮毛格外醒目。多年来，大熊猫在熊类演化谱系中的位置一直令科学家困惑。它们的面部斑纹、行为和其他特征与浣熊有相似之处，曾使人们质疑大熊猫是否与浣熊亲缘关系更近；但遗传学研究证实，大熊猫是真正的熊，与北极熊、棕熊和黑熊同属熊科。与某些熊类亲戚不同，大熊猫不冬眠，全年保持活动。这些标志性的熊类原生于中国中部的山地森林，也擅长攀爬，能够凭借强健的四肢和锋利的爪子在树上行动。
+> It's a winter wonderland for the two giant pandas in today's image, their distinctive black-and-white coats standing out against the snow flurries around them. For years, the giant panda's place in the bear family tree puzzled scientists. Similarities in facial markings, behavior, and other traits once raised questions about whether giant pandas were more closely related to raccoons, but genetic research confirmed they are true bears, belonging to the family Ursidae alongside polar bears, brown bears, and black bears. Unlike some of their bear cousins, pandas don't hibernate, remaining active year-round. Native to the mountain forests of central China, these iconic bears are also skilled climbers, using powerful limbs and sharp claws to navigate the trees.
 > 
 > 
 > 
@@ -72,18 +91,18 @@
 
 </details>
 
-| ![两只正在爬树的大熊猫，四川省，中国](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![两只正在爬树的大熊猫，四川省，中国](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![Two giant pandas climbing a tree, Sichuan, China](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Two giant pandas climbing a tree, Sichuan, China](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg) |
 
 ### 20261218
 
-> 韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)
+> Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
 
 <details>
 <summary>Description</summary>
 
-> 今天的图片中，坐落于意大利西北部海岸的韦内雷港，一排排色彩缤纷的滨水建筑在节日灯光下熠熠生辉。圣彼得教堂俯瞰利古里亚海，历史悠久的多里亚城堡则守望着村镇；停泊成排船只的港湾中，村镇的倒影随波闪烁。韦内雷港位于诗人湾边缘，这片海湾因长久以来从这段如画海岸线汲取灵感的作家和艺术家而得名。几个世纪以来，这座海滨村镇的风貌深受地中海影响，融自然之美与海岸文化于一体。到了12月，节日季又为这片海岸增添了几分光彩。
+> Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.
 > 
 > 
 > 
@@ -91,55 +110,28 @@
 
 </details>
 
-| ![韦内雷港，拉斯佩齐亚，意大利](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![韦内雷港，拉斯佩齐亚，意大利](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_1080x1920.jpg) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg) |
 
 ### 20261217
 
-> 第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)
+> First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
 
 <details>
 <summary>Description</summary>
 
-> 欢迎来到日本降雪最多的地区之一。在这里，这列小火车载着乘客穿越84英里崎岖的山地风光。只见线穿过福岛县一些最偏远的乡村地区，随后进入毗邻的新潟；两地都位于日本最大的岛屿本州岛上。
+> Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.
 > 
-> 铁路线沿着只见川蜿蜒前行，经过群山、穿过隧道，也跨越众多桥梁。四季各有如画景致：冬日银白色的积雪景观、夏日的葱郁绿意，以及秋天的红叶与金叶。最受欢迎的摄影地点之一是今天图片中的第一只见川桥梁，它横跨一片林木覆盖的山谷，钢铁桥架倒映在下方的河水中。要拍出这幅完美画面，时机至关重要：可以在那列绿色小火车隆隆驶过桥梁、穿行于三岛町附近的车站之间时按下快门。
-> 
-> 
-
-</details>
-
-| ![第一只见川桥梁，日本](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![第一只见川桥梁，日本](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_1080x1920.jpg) |
-
-### 20261216
-
-> 日出时的云杉林与群山，波克卢卡，斯洛文尼亚 (© 24K-Production/Alamy)
-
-<details>
-<summary>Description</summary>
-
-> 在阿尔卑斯山脉的东南端，特里格拉夫山海拔高达9396英尺，是斯洛文尼亚的最高峰。在这个将徒步和登山视为自身传统组成部分的国家，登上这座国家象征性的山峰是一项成人礼般的历练。图片中的特里格拉夫山地高耸于波克卢卡广袤的云杉林之上；波克卢卡是一片横跨朱利安阿尔卑斯山脉这一地区的高原。斯洛文尼亚超过一半的国土被森林覆盖。
-> 
-> 特里格拉夫国家公园的这一地区深受越野滑雪爱好者和冬季两项运动员欢迎，也是前往特里格拉夫山开展高山徒步的出发基地。在今天的图片中，寒冷清晨的阳光照在特里格拉夫山地的群峰上，为山峰披上一层山辉。这种泛粉红色的光辉会在日出和日落时照亮山顶，在较冷的月份尤为明显。
+> The railroad winds its way along the Tadami River, past mountains, through tunnels, and across numerous bridges. Each season brings picturesque scenes, from the silver snow-laden landscape of winter to summer's lush greenery and the reds and golds of fall. Among the most popular photography spots is the First Tadami River Bridge, pictured in today's image crossing a forested valley, its iron frame reflected in the river beneath. For that picture-perfect shot, timing is everything: capture the tiny green train chugging across as it makes its way between stations near the small town of Mishima.
 > 
 > 
 
 </details>
 
-| ![云杉林，波克卢卡，斯洛文尼亚](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![云杉林，波克卢卡，斯洛文尼亚](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+| ![First Tadami River Bridge, Japan](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![First Tadami River Bridge, Japan](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_1080x1920.jpg) | who record each bird species they spot, on a designated day between December 14 and January 5. From American kestrels to zone-tailed hawks, hundreds of species are counted, helping to track populations and migration patterns. The project began with just 27 birdwatchers in 1900 and has since spread across the Americas, becoming one of the world's longest-running community science projects.
-> 
-> 
-
-</details>
-
-| ![Common redpoll perched in alder, New York](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Common redpoll perched in alder, New York](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg) |h?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
