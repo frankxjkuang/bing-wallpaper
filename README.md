@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261224
+
+> Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
+
+<details>
+<summary>Description</summary>
+
+> Christmas Eve is shaped for many families by annual traditions: classic meals, familiar music and movies, gift exchanges, or storytelling. At Christmas markets in Austria, festive stalls filled with ornaments, treats, and snow globes like those seen in today's image carry that spirit of tradition and help preserve a bit of the season's magic every year. In the miniature holiday scene here, Santa Claus fills stockings with small gifts and treats, a tradition famously described in Clement Clarke Moore's 1823 poem, "A Visit from St. Nicholas." With Christmas morning just hours away, there's still time to hang your own stockings, leave out some cookies and milk, and don your nightcap for tonight's winter's nap. After all, Santa's on his way.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Christmas Eve](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Christmas Eve](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.SantaStockings_EN-US6378140542_1080x1920.jpg) |
+
 ### 20261223
 
 > The Dome restaurant in Edinburgh, Scotland (© Chris Mitchell Photography/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg) |
-
-### 20261217
-
-> First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)
-
-<details>
-<summary>Description</summary>
-
-> Welcome to one of Japan's snowiest regions, where this little train carries passengers across 84 miles of rugged, mountainous landscapes. The Tadami Line runs through some of the most rural parts of Fukushima Prefecture before crossing into its neighbor, Niigata, on the country's biggest island, Honshu.
-> 
-> The railroad winds its way along the Tadami River, past mountains, through tunnels, and across numerous bridges. Each season brings picturesque scenes, from the silver snow-laden landscape of winter to summer's lush greenery and the reds and golds of fall. Among the most popular photography spots is the First Tadami River Bridge, pictured in today's image crossing a forested valley, its iron frame reflected in the river beneath. For that picture-perfect shot, timing is everything: capture the tiny green train chugging across as it makes its way between stations near the small town of Mishima.
-> 
-> 
-
-</details>
-
-| ![First Tadami River Bridge, Japan](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![First Tadami River Bridge, Japan](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg) |h?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg) |d landscape 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg) |h?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
