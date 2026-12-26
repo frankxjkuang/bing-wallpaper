@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261225
+
+> Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)
+
+<details>
+<summary>Description</summary>
+
+> This little reindeer, peeking out from the woods in Finnish Lapland, takes icy terrain in its stride. Here in the Arctic, reindeer—or caribou as they are known in North America—have adapted to heavy snow, freezing temperatures, and dark days. With ultra-sensitive eyes, thick fur, and large, sharp hooves to dig into snow and grip the ice, they have long been herded by the indigenous Sámi people, who used them to pull sleighs carrying people and cargo.
+> 
+> So, perhaps it was no great leap to picture them flying through the night sky with Santa, as Clement Clarke Moore did in his 1823 poem, "A Visit from St. Nicholas." Reindeer were already associated with snow and sleighs, and older Norse traditions about flying animals may have played a part in creating the legend. The poem firmly established them as Santa's official sleigh pullers and an iconic part of holiday traditions. If you're celebrating Christmas today, we hope you have a merry one.
+> 
+> 
+
+</details>
+
+| ![Christmas Day](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Christmas Day](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.LittleReindeer_EN-US1060802126_1080x1920.jpg) |
+
 ### 20261224
 
 > Snow globes at a Christmas market in Salzburg, Austria (© George Pachantouris/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Two giant pandas climbing a tree, Sichuan, China](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Two giant pandas climbing a tree, Sichuan, China](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg) |
-
-### 20261218
-
-> Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Nestled along the coast in northwestern Italy, the colorful waterfront buildings of Porto Venere shine with festive lights in today's image. The Church of San Pietro overlooks the Ligurian Sea while the historic Doria Castle stands watch over the village, as its reflection shimmers across the harbor among rows of moored boats. Porto Venere sits at the edge of the Gulf of Poets, named for the writers and artists long inspired by this picturesque stretch of coastline. For centuries, the seaside village has drawn much of its character from the Mediterranean, blending its natural beauty and coastal culture. In December, the holiday season adds a little extra sparkle to the coast.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Porto Venere, La Spezia, Italy](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.PortoVenere_EN-US4168711770_1080x1920.jpg) |d landscape 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.TadamiLineTrain_EN-US7961115982_1080x1920.jpg) |h?id=OHR.CarduelisFlammea_EN-US3173535785_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.Ailuropoda_EN-US5507875214_1080x1920.jpg) |rait 4K](https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
