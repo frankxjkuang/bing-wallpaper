@@ -1,5 +1,24 @@
 ## bing wallpaper
 
+### 20261228
+
+> Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India (© ImagesofIndia/Shutterstock)
+
+<details>
+<summary>Description</summary>
+
+> These intricately carved walls and pillars are found within the twin Sas Bahu temples, which sit within an ancient sprawling fortress in central India. Believed to date back to the late 11th century, they were damaged during ensuing wars and invasions, but visitors can still appreciate their artistry; intricate sculptures and ornate pillars carved from sandstone, fine examples of Indian temple sculpture. They are part of the older Gwalior Fort complex, built on a flat-topped sandstone hill nearly 330 feet above the city of Gwalior in the state of Madhya Pradesh. The site is thought to have been used as a fort as far back as the fifth century, and from this vantage point, the rise and fall of empires has been witnessed for over 1,000 years.
+> 
+> 
+> 
+> 
+
+</details>
+
+| ![Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Sas Bahu Temple, Gwalior Fort, Madhya Pradesh, India](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
+|:---------:|:---------:|
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.GwaliorTemple_EN-US3688152393_1080x1920.jpg) |
+
 ### 20261227
 
 > Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)
@@ -112,26 +131,7 @@
 
 | ![Holiday lights on Nubble Light, York, Maine](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Holiday lights on Nubble Light, York, Maine](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1080x1920.jpg) |
-
-### 20261221
-
-> The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)
-
-<details>
-<summary>Description</summary>
-
-> Built in 1750 during the Qing dynasty, the Seventeen-Arch Bridge in Beijing Summer Palace connects popular tourist site Nanhu Island to the eastern shore of Kunming Lake and features 17 arches carved from gray-green granite. Hundreds of white marble posts across the 150-meter-long bridge are decorated with stone lions. Some appear to be on patrol; others seem to be playing a game of hide-and-seek—but all were built as protective symbols to ward off evil spirits. The bridge is famous for the "Golden Light Through the Arches" winter sunset phenomenon, visible from November to January, with the peak viewing period around the winter solstice. The setting sun aligns with the bridge, sending golden light through its arches and creating the luminous effect seen in today's image.
-> 
-> 
-> 
-> 
-
-</details>
-
-| ![Winter solstice, Seventeen-Arch Bridge, China](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![Winter solstice, Seventeen-Arch Bridge, China](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
-|:---------:|:---------:|
-| [Download landscape 4K](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.KunmingSolstice_EN-US5747347508_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
+| [Download landscape 4K](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.HolidayNeddick_EN-US2663088849_1080x1920.jpg) |unmingSolstice_EN-US5747347508_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.CarduelisFlammea_EN-US3173535785_1080x1920.jpg) |ownload portrait 4K](https://cn.bing.com/th?id=OHR.FourGait_EN-US3037551528_1080x1920.jpg) |https://cn.bing.com/th?id=OHR.ValettaSunrise_EN-US6993641480_1080x1920.jpg) |andscape 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_1080x1920.jpg) |6643887924_1080x1920.jpg) |) |
 |:---------:|:---------:|
 | [Download landscape 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_UHD.jpg) | [Download portrait 4K](https://cn.bing.com/th?id=OHR.VltavaPrague_EN-US6068116977_1080x1920.jpg) |h?id=OHR.DakotaBison_EN-US0710175615_UHD.jpg&pid=hp&w=400&h=224&rs=1&c=4) | ![National Bison Day](https://cn.bing.com/th?id=OHR.DakotaBison_EN-US0710175615_1080x1920.jpg&pid=hp&w=155&h=315&rs=1&c=4) |
 |:---------:|:---------:|
